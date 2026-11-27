@@ -4,6 +4,7 @@
 
 
 
+[[new-permission-required]]
 === Nova permissão necessária
 
 A seguinte permissão agora é necessária para gerenciar volumes do Azure NetApp Files do BlueXP:

@@ -4,6 +4,7 @@
 
 
 
+[[support-for-volume-templates]]
 === Suporte para modelos de volume
 
 Um novo serviço de Modelos de Aplicativo permite que você configure um modelo de volume para o Azure NetApp Files.  O modelo deve facilitar seu trabalho porque certos parâmetros de volume já estarão definidos no modelo, como pool de capacidade, tamanho, protocolo, VNet e sub-rede onde o volume deve residir e muito mais.  Quando um parâmetro já estiver predefinido, você pode simplesmente pular para o próximo parâmetro de volume.

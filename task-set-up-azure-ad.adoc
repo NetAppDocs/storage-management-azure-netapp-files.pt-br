@@ -18,6 +18,8 @@ O NetApp Console precisa de permissões para configurar e gerenciar o Azure NetA
 
 
 
+[[step-1-create-the-application]]
+[[create-AD-application]]
 == Etapa 1: Crie o aplicativo
 
 Crie um aplicativo Microsoft Entra e uma entidade de serviço que o Console possa usar para controle de acesso baseado em função.
@@ -69,6 +71,7 @@ Seu aplicativo AD agora está configurado e você deve ter copiado o ID do aplic
 
 
 
+[[step-2-assign-the-app-to-a-role]]
 == Etapa 2: atribuir uma função ao aplicativo
 
 Você deve vincular a entidade de serviço à sua assinatura do Azure e atribuir a ela uma função personalizada que tenha as permissões necessárias.
@@ -138,6 +141,7 @@ O principal serviço do Console agora tem as permissões do Azure necessárias p
 
 
 
+[[step-3-add-the-credentials-to-the-console]]
 == Etapa 3: adicione as credenciais ao console
 
 Ao criar o sistema Azure NetApp Files , você será solicitado a selecionar as credenciais associadas à entidade de serviço.  Você precisa adicionar essas credenciais ao Console antes de criar o sistema.

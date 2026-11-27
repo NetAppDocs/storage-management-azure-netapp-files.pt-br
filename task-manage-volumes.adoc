@@ -18,6 +18,7 @@ Você pode gerenciar volumes existentes conforme suas necessidades de armazename
 
 
 
+[[edit-a-volumes-size-and-tags]]
 == Editar o tamanho e as tags de um volume
 
 Depois de criar um volume, você pode modificar seu tamanho e tags a qualquer momento.
@@ -31,6 +32,7 @@ Depois de criar um volume, você pode modificar seu tamanho e tags a qualquer mo
 
 
 
+[[change-the-volumes-service-level]]
 == Alterar o nível de serviço do volume
 
 Depois de criar um volume, você pode alterar o nível de serviço a qualquer momento, desde que o pool de capacidade de destino já exista.
@@ -47,6 +49,7 @@ O volume é movido para o outro pool de capacidade sem impacto no volume.
 
 
 
+[[manage-snapshot-copies]]
 == Gerenciar cópias de instantâneos
 
 Cópias instantâneas fornecem uma cópia pontual do seu volume.  Crie cópias de Snapshot, restaure os dados para um novo volume e exclua cópias de Snapshot.
@@ -65,6 +68,7 @@ Cópias instantâneas fornecem uma cópia pontual do seu volume.  Crie cópias d
 
 
 
+[[delete-volumes]]
 == Excluir volumes
 
 Exclua os volumes que você não precisa mais.
